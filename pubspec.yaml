@@ -1,0 +1,54 @@
+name: flare_new
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.1 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.1.0
+  firebase_auth: ^6.0.2
+  cloud_firestore: ^6.0.1
+  shared_preferences: ^2.2.3
+  image_picker: ^1.1.0
+  google_maps_flutter: ^2.13.1
+  firebase_database: ^12.0.2
+  geolocator: ^14.0.2
+  cloudinary_public: ^0.23.1
+  path: ^1.9.0
+  intl: ^0.18.1
+  url_launcher: ^6.2.6
+  geocoding: ^4.0.0
+  cached_network_image: ^3.3.1
+  video_player: ^2.10.1
+  firebase_messaging: ^16.0.3
+  flutter_local_notifications: ^17.2.2
+  googleapis_auth: ^1.4.1
+  http: ^1.1.0
+  video_compress: ^3.1.2
+  cloud_functions: ^6.1.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/SplashScreen.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/google.png
+    - assets/images/Flare_Alert.png
+    - assets/images/SplashScreen.png
+    - assets/images/facebook.png
+    - assets/images/background.png

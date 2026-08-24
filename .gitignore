@@ -83,3 +83,5 @@ google-services.json
 
 # Supabase / Firebase secrets
 supabase/functions/firebase-service-account.json
+
+assets/Profile/service-account.json.json
